@@ -1,2 +1,2 @@
 // URL del Apps Script que guarda los eventos en la planilla de Google.
-window.GUARDIAN_ENDPOINT = "https://script.google.com/macros/s/AKfycbwdyoFfz5nQ7RjDOYp8DedMXq-GjtDcsKs5IJ2sxJt6-eYfe07rKvO3M6SZwloXSagb/exec";
+https://script.google.com/macros/s/AKfycbw0T0tqDQmVudHjCNeUhdmv2XgcTZhVsM-Q0Cv4scIl72J_M-8UMsV7xQJhGNk1jqyE/exec
